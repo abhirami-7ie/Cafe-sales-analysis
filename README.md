@@ -55,6 +55,4 @@ Weekdays: Demand is fairly even across the week
 
 Data quality: About 31% of revenue has an unknown payment method, so payment findings need caution
 
-🖼️ Dashboard Preview
 
-Café Sales Dashboard
